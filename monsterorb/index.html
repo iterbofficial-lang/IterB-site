@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>モンスターオーブ | Monster Orb</title>
+  <meta name="description" content="オーブを融合して戦うパズルバトルRPG『モンスターオーブ』。属性を見極め、仲間を育て、強大な敵に挑め。" />
+  <meta property="og:title" content="モンスターオーブ | Monster Orb" />
+  <meta property="og:description" content="オーブ融合パズル×モンスター育成。モンスターオーブ公式サイト。" />
+  <meta property="og:image" content="./assets/app-icon.png" />
+  <meta name="theme-color" content="#07101c" />
+  <link rel="icon" href="./assets/app-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-nav">
+    <a class="nav-brand" href="./index.html" title="モンスターオーブ">
+      <img src="./assets/app-icon.png" alt="" width="36" height="36" />
+      <span>モンスターオーブ</span>
+    </a>
+    <nav aria-label="サイト内">
+      <ul class="nav-links">
+        <li class="nav-hide-sm"><a href="#elements">属性</a></li>
+        <li class="nav-hide-sm"><a href="#worlds">世界</a></li>
+        <li class="nav-hide-sm"><a href="#gameplay">遊び方</a></li>
+        <li><a href="./support.html">サポート</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-label="ヒーロー">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-veil" aria-hidden="true"></div>
+      <canvas id="orb-canvas" aria-hidden="true"></canvas>
+
+      <div class="hero-inner">
+        <div class="hero-logo-wrap">
+          <img class="hero-logo" src="./assets/title-logo.png" alt="モンスターオーブ MONSTER ORB" width="720" height="240" />
+        </div>
+        <h1 class="hero-title">オーブを融合し、戦う。</h1>
+        <p class="hero-lead">落下合体パズルで属性を繋げ、育てたモンスターと共に強大な敵へ挑むバトルRPG。</p>
+        <div class="cta-group">
+          <a class="btn btn-primary" data-store="apple" href="#download">App Store</a>
+          <a class="btn btn-secondary" data-store="google" href="#download">Google Play</a>
+        </div>
+      </div>
+
+      <div class="hero-orb-stage" aria-hidden="true">
+        <img src="./assets/gacha-orb.png" alt="" width="220" height="330" />
+      </div>
+
+      <div class="scroll-hint" aria-hidden="true">
+        Scroll
+        <span></span>
+      </div>
+    </section>
+
+    <section class="section elements" id="elements">
+      <div class="section-inner">
+        <p class="section-kicker reveal">Elements</p>
+        <h2 class="section-title reveal reveal-delay-1">四属性のオーブが、戦局を変える</h2>
+        <p class="section-copy reveal reveal-delay-2">火・水・木・光。落下するオーブを融合して戦力を高め、敵の弱点を突け。</p>
+
+        <div class="orbit-stage reveal reveal-delay-3" aria-hidden="true">
+          <div class="orbit-core">
+            <img src="./assets/app-icon.png" alt="" width="220" height="220" />
+          </div>
+          <div class="orbit-ring">
+            <img class="orbit-item" src="./assets/orb-fire.png" alt="" />
+            <img class="orbit-item" src="./assets/orb-water.png" alt="" />
+            <img class="orbit-item" src="./assets/orb-wood.png" alt="" />
+            <img class="orbit-item" src="./assets/orb-light.png" alt="" />
+          </div>
+          <div class="orbit-ring reverse">
+            <img class="orbit-item" src="./assets/orb-light.png" alt="" />
+            <img class="orbit-item" src="./assets/orb-wood.png" alt="" />
+            <img class="orbit-item" src="./assets/orb-fire.png" alt="" />
+            <img class="orbit-item" src="./assets/orb-water.png" alt="" />
+          </div>
+        </div>
+
+        <ul class="element-labels reveal">
+          <li data-el="fire">FIRE</li>
+          <li data-el="water">WATER</li>
+          <li data-el="wood">WOOD</li>
+          <li data-el="light">LIGHT</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section worlds" id="worlds">
+      <div class="section-inner">
+        <p class="section-kicker reveal">Worlds</p>
+        <h2 class="section-title reveal reveal-delay-1">広がる舞台へ踏み込め</h2>
+        <p class="section-copy reveal reveal-delay-2">炎の戦場、蒼い海原、空を駆ける方舟。多彩な舞台でクエストが待つ。</p>
+
+        <div class="world-rail">
+          <article class="world-panel reveal">
+            <img src="./assets/world-flame.jpg" alt="炎の戦場" loading="lazy" />
+            <div class="world-caption">
+              <h3>炎の戦場</h3>
+              <p>灼熱の反撃が待つ前線。</p>
+            </div>
+          </article>
+          <article class="world-panel reveal reveal-delay-1">
+            <img src="./assets/world-sea.jpg" alt="蒼い海原" loading="lazy" />
+            <div class="world-caption">
+              <h3>蒼い海原</h3>
+              <p>波間に潜む強大な敵。</p>
+            </div>
+          </article>
+          <article class="world-panel reveal reveal-delay-2">
+            <img src="./assets/world-sky.jpg" alt="空の方舟" loading="lazy" />
+            <div class="world-caption">
+              <h3>空の方舟</h3>
+              <p>雲上に浮かぶ未知の航路。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gameplay" id="gameplay">
+      <div class="section-inner gameplay-grid">
+        <div>
+          <p class="section-kicker reveal">Gameplay</p>
+          <h2 class="section-title reveal reveal-delay-1">直感のパズル、奥深い育成</h2>
+          <p class="section-copy reveal reveal-delay-2">合体で力を溜め、パーティを鍛え、ガチャで新たな仲間を迎え入れよう。</p>
+          <ul class="feature-list">
+            <li class="reveal">
+              <span class="feature-index">01</span>
+              <div>
+                <h3>オーブ融合バトル</h3>
+                <p>落下するオーブを繋げて融合。属性連鎖で一気に形勢を逆転。</p>
+              </div>
+            </li>
+            <li class="reveal reveal-delay-1">
+              <span class="feature-index">02</span>
+              <div>
+                <h3>モンスター育成</h3>
+                <p>強化石で育て、編成を練り上げてボス戦に備えよ。</p>
+              </div>
+            </li>
+            <li class="reveal reveal-delay-2">
+              <span class="feature-index">03</span>
+              <div>
+                <h3>召喚ガチャ</h3>
+                <p>光り輝くオーブから、戦況を変える仲間が現れる。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="gameplay-visual reveal reveal-delay-3">
+          <img src="./assets/gacha-banner.jpg" alt="ガチャ召喚のイメージ" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section download" id="download">
+      <div class="section-inner">
+        <p class="section-kicker reveal">Download</p>
+        <h2 class="section-title reveal reveal-delay-1">今すぐ冒険を始めよう</h2>
+        <p class="section-copy reveal reveal-delay-2">ストア公開後、ここからインストールできます。サポートやポリシーも同サイトで確認できます。</p>
+        <div class="cta-group reveal reveal-delay-3">
+          <a class="btn btn-primary" data-store="apple" href="#download">App Store で見る</a>
+          <a class="btn btn-secondary" data-store="google" href="#download">Google Play で見る</a>
+          <a class="btn btn-secondary" href="./support.html">サポートへ</a>
+        </div>
+        <p class="store-note reveal">ストアURLは公開後に config.js へ設定します。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        モンスターオーブ
+        <small>© <span data-year></span> akidainai</small>
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">IterBトップ</a>
+        <a href="./support.html">サポート</a>
+        <a href="./privacy.html">プライバシー</a>
+        <a href="./terms.html">利用規約</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/particles.js"></script>
+  <script src="./js/site.js"></script>
+</body>
+</html>

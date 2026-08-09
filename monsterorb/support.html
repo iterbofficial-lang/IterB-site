@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>サポート | モンスターオーブ</title>
+  <meta name="description" content="モンスターオーブのサポート・お問い合わせページ。" />
+  <meta name="theme-color" content="#07101c" />
+  <link rel="icon" href="./assets/app-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-nav is-scrolled">
+    <a class="nav-brand" href="./index.html" title="モンスターオーブ">
+      <img src="./assets/app-icon.png" alt="" width="36" height="36" />
+      <span>モンスターオーブ</span>
+    </a>
+    <nav aria-label="サイト内">
+      <ul class="nav-links">
+        <li><a href="./index.html">トップ</a></li>
+        <li><a href="./support.html" aria-current="page">サポート</a></li>
+        <li class="nav-hide-sm"><a href="./privacy.html">プライバシー</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="section-inner">
+        <p class="section-kicker">Support</p>
+        <h1>サポート</h1>
+        <p>不具合報告、操作のご質問、ストア審査用のお問い合わせはこちらからどうぞ。</p>
+      </div>
+    </header>
+
+    <div class="content-wrap">
+      <section class="support-panel reveal is-in">
+        <h2>お問い合わせ</h2>
+        <p>件名に「モンスターオーブ」と端末（iOS / Android）、アプリバージョンが分かる情報を添えてください。通常、数日以内にご返信します。</p>
+        <a class="mail-link" data-contact-email href="#">contact</a>
+        <p class="config-warning" data-config-warning>
+          公開前に <code>website/js/config.js</code> の <code>contactEmail</code> を実メールへ変更してください。
+        </p>
+      </section>
+
+      <section class="faq" aria-label="よくある質問">
+        <details class="reveal">
+          <summary>セーブデータが消えた</summary>
+          <p>プレイデータは端末内に保存されます。アプリの削除、端末初期化、OSのストレージ整理などで消える場合があります。設定内のデータリセットを実行した場合も復元できません。</p>
+        </details>
+        <details class="reveal reveal-delay-1">
+          <summary>ジェムやガチャについて</summary>
+          <p>ジェムはアプリ内で獲得・利用するゲーム内通貨です。現金等との交換や払い戻しはできません。ガチャの仕様はアプリ内表示および利用規約をご確認ください。</p>
+        </details>
+        <details class="reveal reveal-delay-2">
+          <summary>広告や課金はありますか</summary>
+          <p>現バージョンでは広告SDK・広告視聴報酬・アプリ内課金は提供していません。将来追加する場合はプライバシーポリシーと利用規約を更新します。</p>
+        </details>
+        <details class="reveal reveal-delay-3">
+          <summary>対応端末</summary>
+          <p>iOS / Android 向けに配信予定です。対応OSバージョンは各ストアの記載をご確認ください。</p>
+        </details>
+      </section>
+
+      <section class="support-panel reveal" style="margin-top: 2.5rem; border-bottom: 0;">
+        <h2>関連ページ</h2>
+        <p>
+          <a class="mail-link" href="./privacy.html">プライバシーポリシー</a>
+          <span style="opacity:0.4; margin: 0 0.75rem;">/</span>
+          <a class="mail-link" href="./terms.html">利用規約</a>
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        モンスターオーブ
+        <small>© <span data-year></span> akidainai</small>
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">IterBトップ</a>
+        <a href="./support.html">サポート</a>
+        <a href="./privacy.html">プライバシー</a>
+        <a href="./terms.html">利用規約</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/site.js"></script>
+</body>
+</html>
